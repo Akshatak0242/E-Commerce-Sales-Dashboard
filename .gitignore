@@ -1,0 +1,15 @@
+# Power BI
+*.pbix.bak
+~$*.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Excel temp files
+~$*.xlsx
+*.tmp
+
+# Editor
+.vscode/
+.idea/
